@@ -1,0 +1,21 @@
+# Build output (the exe is built into the main folder)
+bin/
+obj/
+dist/
+/Durrty OPTCG Coach.exe
+/*.pdb
+*.user
+.vs/
+
+# Card data extracted from a local OPTCGSim install (the app builds this itself at runtime)
+src/DurrtyOPTCGCoach/wwwroot/data/
+
+# Combat logs / personal data
+*.log
+OPTCGAnalyzer.cfg
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
+node_modules/
